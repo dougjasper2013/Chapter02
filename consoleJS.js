@@ -28,3 +28,15 @@ function calculateTotalPrice(
 
 let total: string = calculateTotalPrice(3.99, "ten", 0.2);
 console.log(total);
+
+let flag: boolean = false;
+
+flag = "table";
+
+let today: Date;
+today = new Date();
+
+// today.addMonths(2);
+
+console.log(today);
+console.log(today.getDate());
