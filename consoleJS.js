@@ -58,3 +58,10 @@ fetch("https://swapi.dev/api/people/2")
 function isCharacter(character: any): character is { name: string } {
   return "name" in character;
 }
+
+const numbers: number[] = [];
+numbers.push(1);
+numbers.push(2);
+console.log(numbers);
+
+numbers.push("ten");
