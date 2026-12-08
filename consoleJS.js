@@ -7,3 +7,24 @@ console.log(typeof date);
 
 score = "ten";
 console.log(typeof score);
+
+// let unitPrice: number;
+// unitPrice = "ten";
+
+function calculateTotalPrice(
+    unitPrice: number,
+    quantity: number,
+    discount: number,
+): number {
+    const priceWithoutDiscount = unitPrice * quantity;
+    const discountAmount = priceWithoutDiscount * discount;
+
+    return (
+        priceWithoutDiscount - discountAmount
+    );
+}
+//let total: number = calculateTotalPrice(3.99, 10, 0.2);
+//console.log(total);
+
+let total: string = calculateTotalPrice(3.99, "ten", 0.2);
+console.log(total);
