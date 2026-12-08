@@ -1,9 +1,9 @@
-function calculateTotalPriceJS(
-    product,
-    quantity,
-    discount,
+function calculateTotalPrice(
+    product: { name: string, unitPrice: number },
+    quantity: number,
+    discount: number,
 ) {
-    const priceWithoutDiscount = product.price * quantity;
+    const priceWithoutDiscount = product.unitPrice * quantity;
     const discountAmount = priceWithoutDiscount * discount;
 
     return (
