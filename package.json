@@ -1,0 +1,9 @@
+{
+  "name": "tsc-play",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
